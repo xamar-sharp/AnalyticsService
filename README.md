@@ -4,9 +4,9 @@
 Микросервис WebAPI ASP.NET Core, отвечающий за высокозатратные аналитические операции на сервере для предоставления результата конечному клиенту.
 ## Установка
 Выполните эту команду в командной строке Windows:
-	```bash
-		git clone https://github.com/xamar-sharp/AnalyticsMicroservice.git
-	```
+```bash
+	git clone https://github.com/xamar-sharp/AnalyticsMicroservice.git
+```
 
 ## Использование
 Опубликовано в development-форме и может быть вами модифицировано,
